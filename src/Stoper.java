@@ -14,31 +14,31 @@ public class Stoper extends JFrame {
 
     public Stoper() {
         setTitle("Aneta Fornal");
-        GridBagConstraints gbc = new GridBagConstraints();
+        GridBagConstraints g = new GridBagConstraints();
         czas.setFont(new Font("Serif", Font.BOLD, 30));
         czas.setHorizontalAlignment(JTextField.CENTER);
         czas.setEditable(false);
-        gbc.gridx = 0;
-        gbc.gridy = 0;
-        gbc.gridwidth = 3;
-        gbc.insets = new Insets(20, 20, 20, 20);
-        gbc.fill = GridBagConstraints.HORIZONTAL;
-        panel.add(czas, gbc);
+        g.gridx = 0;
+        g.gridy = 0;
+        g.gridwidth = 3;
+        g.insets = new Insets(20, 20, 20, 20);
+        g.fill = GridBagConstraints.HORIZONTAL;
+        panel.add(czas, g);
 
-        gbc.gridwidth = 1;
-        gbc.gridy = 1;
+        g.gridwidth = 1;
+        g.gridy = 1;
 
-        gbc.gridx = 0;
-        gbc.insets = new Insets(10, 20, 20, 10);
-        panel.add(start, gbc);
+        g.gridx = 0;
+        g.insets = new Insets(10, 20, 20, 10);
+        panel.add(start, g);
 
-        gbc.gridx = 1;
-        gbc.insets = new Insets(10, 10, 20, 10);
-        panel.add(stop, gbc);
+        g.gridx = 1;
+        g.insets = new Insets(10, 10, 20, 10);
+        panel.add(stop, g);
 
-        gbc.gridx = 2;
-        gbc.insets = new Insets(10, 10, 20, 20);
-        panel.add(reset, gbc);
+        g.gridx = 2;
+        g.insets = new Insets(10, 10, 20, 20);
+        panel.add(reset, g);
 
         timer = new Timer(1, new ActionListener() {
             int sekundy, minuty, godziny, milisekundy;
